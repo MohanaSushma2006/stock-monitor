@@ -8,8 +8,7 @@ import java.util.Scanner;
 public class Main {
 
     // Replace with your API key
-    static String API_KEY = "ZQQ7GSN4UMGTUBV7";
-
+    static String API_KEY = "YOUR_NEW_API_KEY";
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
